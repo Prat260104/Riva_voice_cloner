@@ -1,0 +1,7 @@
+TTS
+torch
+torchaudio
+scipy
+sounddevice
+soundfile
+numpy
